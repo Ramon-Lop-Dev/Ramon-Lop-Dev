@@ -1,6 +1,6 @@
 ![Ramón Steven López · Desarrollador full-stack en Managua, Nicaragua](./perfil.svg)
 
-## Hola, soy Ramón 👋
+## Hola, soy Ramón López 👋
 
 Soy egresado de **Ingeniería en Sistemas por la UNICIT**. Desarrollo aplicaciones web y móviles.
 
