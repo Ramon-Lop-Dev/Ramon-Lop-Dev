@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="300" viewBox="0 0 1100 300">
+<title>Ramón Steven López · Desarrollador full-stack</title>
+<defs>
+<radialGradient id="bg" cx="80%" cy="50%" r="75%"><stop stop-color="#522608"/><stop offset=".48" stop-color="#221814"/><stop offset="1" stop-color="#101013"/></radialGradient>
+<linearGradient id="wave" x1="0" y1="0" x2="1" y2=".45"><stop stop-color="#ffd172"/><stop offset=".48" stop-color="#ff870a"/><stop offset="1" stop-color="#ff4823"/></linearGradient>
+<pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#ffa252" opacity=".17"/></pattern>
+<style>
+@keyframes pulse{0%,100%{opacity:.4}50%{opacity:1}}
+@keyframes travel{to{stroke-dashoffset:-1000}}
+@keyframes drift{50%{transform:translateY(-6px)}}
+@media (prefers-reduced-motion:no-preference){
+.dot{animation:pulse 3s ease-in-out infinite}
+.beam{animation:travel 9s linear infinite}
+.ring{animation:drift 8s ease-in-out infinite}
+}
+</style></defs>
+<rect width="1100" height="300" rx="18" fill="url(#bg)"/>
+<rect x="610" width="480" height="300" fill="url(#grid)"/>
+<g font-family="Consolas,monospace" font-size="15" letter-spacing="2.5" fill="#ffaa55">
+<circle class="dot" cx="60" cy="57" r="6" fill="#ff882b"/>
+<text x="80" y="62">RAMON-LOP-DEV</text>
+<text x="54" y="253" fill="#e4c4a9" font-size="14">MANAGUA / NICARAGUA</text></g>
+<g font-family="Segoe UI,Arial,sans-serif">
+<text x="50" y="139" fill="#fffaf6" font-size="56" font-weight="700" letter-spacing="-1.6">Ramón Steven López</text>
+<style>@media(prefers-reduced-motion:no-preference){.role{visibility:hidden}.animated{visibility:visible}}@media(prefers-reduced-motion:reduce){.animated{display:none}}</style><text class="role" x="54" y="187" font-size="25" fill="#ff9f42">Desarrollo web y móvil</text><g class="animated"><style>@keyframes type0{0%,0%{width:0}10%,20%{width:320px}24%,100%{width:0}}#r0{animation:type0 16s steps(20) infinite}</style><clipPath id="clip0"><rect id="r0" x="87" y="150" width="0" height="53"/></clipPath><text clip-path="url(#clip0)" font-size="26" font-family="Consolas,monospace" x="87" y="187" textLength="320" lengthAdjust="spacingAndGlyphs" fill="#ffa559">Full Stack Developer</text><style>@keyframes type1{0%,25%{width:0}35%,45%{width:240px}49%,100%{width:0}}#r1{animation:type1 16s steps(15) infinite}</style><clipPath id="clip1"><rect id="r1" x="87" y="150" width="0" height="53"/></clipPath><text clip-path="url(#clip1)" font-size="26" font-family="Consolas,monospace" x="87" y="187" textLength="240" lengthAdjust="spacingAndGlyphs" fill="#ffa559">AI &amp; Automation</text><style>@keyframes type2{0%,50%{width:0}60%,70%{width:240px}74%,100%{width:0}}#r2{animation:type2 16s steps(15) infinite}</style><clipPath id="clip2"><rect id="r2" x="87" y="150" width="0" height="53"/></clipPath><text clip-path="url(#clip2)" font-size="26" font-family="Consolas,monospace" x="87" y="187" textLength="240" lengthAdjust="spacingAndGlyphs" fill="#ffa559">API Development</text><style>@keyframes type3{0%,75%{width:0}85%,95%{width:256px}99%,100%{width:0}}#r3{animation:type3 16s steps(16) infinite}</style><clipPath id="clip3"><rect id="r3" x="87" y="150" width="0" height="53"/></clipPath><text clip-path="url(#clip3)" font-size="26" font-family="Consolas,monospace" x="87" y="187" textLength="256" lengthAdjust="spacingAndGlyphs" fill="#ffa559">Mobile Developer</text><text x="54" y="186" font-size="26" fill="#ff863e" font-weight="700">&gt;</text></g><text x="54" y="219" font-size="18" fill="#f1e8df" font-weight="400">Aplicaciones web y móviles · IA y automatización</text></g>
+<g font-family="Consolas,monospace" font-size="17">
+<rect x="645" y="38" width="410" height="225" rx="15" fill="#121114" stroke="#b45f26" stroke-width="1.5"/>
+<path d="M645 80H1055 M691 80V230 M645 230H1055" stroke="#423129"/>
+<g fill="#ff8037"><circle cx="669" cy="59" r="5"/><circle cx="687" cy="59" r="5" fill="#ffbc66"/><circle cx="705" cy="59" r="5" fill="#8a5232"/></g>
+<text x="823" y="65" fill="#ffe3c5" font-size="15">main.py</text>
+<g fill="#957960" font-size="14"><text x="665" y="108">1</text><text x="665" y="134">2</text><text x="665" y="160">3</text><text x="665" y="186">4</text><text x="665" y="212">5</text></g>
+<g fill="#fff4e4"><text x="709" y="108"><tspan fill="#ff8b44">from</tspan> fastapi <tspan fill="#ff8b44">import</tspan> FastAPI</text>
+<text x="709" y="134">app = <tspan fill="#ffd17c">FastAPI</tspan>()</text>
+<text x="709" y="160" fill="#ffc460">@app.get(<tspan fill="#ff9954">"/"</tspan>)</text>
+<text x="709" y="186"><tspan fill="#ff8b44">def</tspan> inicio():</text>
+<text x="746" y="212"><tspan fill="#ff8b44">return</tspan> {"dev": "Ramón"}</text></g>
+<rect x="991" y="197" width="3" height="18" class="dot" fill="#ff852a"/>
+<text x="668" y="252" fill="#ffad66" font-size="14">&gt;_  Python</text>
+<text x="949" y="252" fill="#f5c098" font-size="14">FastAPI</text></g>
+<path d="M54 278H590" stroke="#553122"/>
+<path class="beam" d="M54 278H590" pathLength="1000" stroke="#ff842d" stroke-width="2" stroke-dasharray="185 815"/>
+</svg>
